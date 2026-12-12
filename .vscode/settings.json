@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "algorithm": "cpp",
+    "random": "cpp",
+    "chrono": "cpp"
+  },
+  "idf.pythonInstallPath": "/usr/local/bin/python3"
+}
